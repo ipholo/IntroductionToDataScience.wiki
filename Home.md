@@ -1,4 +1,4 @@
-## **What is Data Science? **
+## What is Data Science?
 
 Data science is an interdisciplinary field that uses scientific methods, processes, algorithms and systems to extract knowledge and insights from data in various forms, both structured and unstructured, similar to data mining.
 
@@ -7,4 +7,4 @@ Data science is a "concept to unify statistics, data analysis, machine learning 
 There’s a joke that says a data scientist is someone who knows more statistics than a computer scientist and more computer science than a statistician.
 
 
-# Basic Examples Using Python
+### Basic Examples Using Python
